@@ -1,3 +1,4 @@
+
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./mobile-dark.svg">
   <source media="(prefers-color-scheme: light) and (max-width: 640px)" srcset="./mobile-light.svg">
@@ -83,13 +84,20 @@
 
 ### 04 · PROJECT.NODES
 
-<a href="https://github.com/manishyadav73/FerryWala">
+<a href="https://github.com/manishyadav73/FerryWalaProduction">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/node-ferrywala-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/node-ferrywala-light.svg">
     <img src="./assets/node-ferrywala-dark.svg" alt="FerryWala: hyperlocal street vendor marketplace with realtime tracking. React, Spring Boot, MySQL, JWT, WebSockets." width="100%">
   </picture>
 </a>
+
+<div align="center">
+
+[![FerryWala GitHub](https://img.shields.io/badge/GitHub-FerryWalaProduction-181717?style=flat-square&logo=github)](https://github.com/manishyadav73/FerryWalaProduction)
+[![FerryWala Live Demo](https://img.shields.io/badge/Live-Demo-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://ferrywalla.vercel.app/)
+
+</div>
 
 <a href="https://github.com/manishyadav73/PrognosAi_Infosys-SpringBoard">
   <picture>
@@ -109,7 +117,7 @@
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
-| [**FerryWala**](https://github.com/manishyadav73/FerryWala) | Hyperlocal street vendor marketplace with realtime tracking | `React` `Spring Boot` `MySQL` `JWT` `WebSockets` |
+| [**FerryWala**](https://github.com/manishyadav73/FerryWalaProduction) | Hyperlocal street vendor marketplace with realtime tracking | `React` `Spring Boot` `MySQL` `JWT` `WebSockets` |
 | [**PrognosAI**](https://github.com/manishyadav73/PrognosAi_Infosys-SpringBoard) | Predictive maintenance system built during the Infosys Springboard internship | `Python` `LSTM` `GRU` |
 | [**campus-Event**](https://github.com/manishyadav73/campus-Event) | Campus event project | `HTML` |
 
@@ -119,9 +127,9 @@
 
 ```text
 # pinned repositories · primary language
-FerryWala                      JavaScript
-PrognosAi_Infosys-SpringBoard  Python
-campus-Event                   HTML
+FerryWalaProduction           JavaScript
+PrognosAi_Infosys-SpringBoard Python
+campus-Event                  HTML
 ```
 
 <div align="center">
